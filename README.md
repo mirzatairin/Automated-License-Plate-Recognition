@@ -2,21 +2,22 @@ Automated License Plate Recognition (ALPR)
 
 An end-to-end **Automatic License Plate Recognition (ALPR)** system built using **YOLOv8** and **EasyOCR**.
 This project detects vehicle license plates from images, crops the detected region, and extracts the plate text using Optical Character Recognition (OCR).
+[The project was built as a part of my undergraduate thesis]
 
 ---
 
-## 📌 Features
+## Features
 
-* 🔍 License plate detection using **YOLOv8**
-* 🖼️ Automatic cropping of detected license plates
-* 🔠 OCR-based text extraction using **EasyOCR**
-* 📊 Visualization of detection results
-* ☁️ Google Colab friendly workflow
-* 🤖 Custom training support with Roboflow datasets
+* License plate detection using **YOLOv8**
+* Automatic cropping of detected license plates
+* OCR-based text extraction using **EasyOCR**
+* Visualization of detection results
+* Google Colab friendly workflow
+* Custom training support with Roboflow datasets
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * Python
 * YOLOv8 (`ultralytics`)
@@ -28,7 +29,7 @@ This project detects vehicle license plates from images, crops the detected regi
 
 ---
 
-## 📂 Project Workflow
+## Project Workflow
 
 ```text
 Input Vehicle Image
